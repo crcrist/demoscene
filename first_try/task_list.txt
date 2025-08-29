@@ -1,0 +1,36 @@
+Project Overview: Audio Spectrum Visualizer
+What we're building:
+
+A window that displays audio input as colorful frequency bars
+Real-time audio capture from microphone
+FFT processing to convert audio to frequency data
+Visual bars that dance with the music
+Assembly optimization for the heavy math parts
+
+Development Phases
+Phase 1: Basic Window & Graphics (Pure C++)
+
+Set up a simple graphics window
+Draw basic rectangles/bars
+Handle window events
+
+Phase 2: Static Visualization (Pure C++)
+
+Create a fake spectrum display with sample data
+Learn to draw smooth, colorful bars
+Add basic animation
+
+Phase 3: Audio Input (C++)
+
+Capture audio from microphone
+Display raw audio waveform
+
+Phase 4: FFT Magic (C++ then optimize with ASM)
+
+Convert audio to frequency spectrum
+Connect spectrum data to visual bars
+
+Phase 5: Assembly Optimization (C++ + ASM)
+
+Optimize the FFT with hand-written assembly
+Speed up critical rendering loops
